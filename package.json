@@ -1,0 +1,14 @@
+{
+  "name": "nordarcana-theme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NordArcana — Shopify Liquid theme MVP for tarot DTC demo",
+  "scripts": {
+    "dev": "shopify theme dev --store nordarcana.myshopify.com",
+    "push": "shopify theme push --store nordarcana.myshopify.com"
+  },
+  "devDependencies": {
+    "@shopify/cli": "^4.3.0",
+    "@shopify/theme": "^3.58.2"
+  }
+}
